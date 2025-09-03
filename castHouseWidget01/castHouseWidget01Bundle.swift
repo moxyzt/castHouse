@@ -2,7 +2,7 @@
 //  castHouseWidget01Bundle.swift
 //  castHouseWidget01
 //
-//  Created by 🍉 on 2025/9/3.
+//  小组件Bundle入口文件
 //
 
 import WidgetKit
@@ -12,7 +12,5 @@ import SwiftUI
 struct castHouseWidget01Bundle: WidgetBundle {
     var body: some Widget {
         castHouseWidget01()
-        castHouseWidget01Control()
-        castHouseWidget01LiveActivity()
     }
 }

@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F1082F0C2E6819AF00E0540D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F1082F0B2E6819AF00E0540D /* WidgetKit.framework */; };
+		F1082F0E2E6819AF00E0540D /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F1082F0D2E6819AF00E0540D /* SwiftUI.framework */; };
+		F1082F1F2E6819B000E0540D /* castHouseWidget01Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F1082F092E6819AF00E0540D /* castHouseWidget01Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		F1082ED82E680E3000E0540D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,13 +27,47 @@
 			remoteGlobalIDString = F1082EC92E680E2F00E0540D;
 			remoteInfo = castHouse;
 		};
+		F1082F1D2E6819B000E0540D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F1082EC22E680E2F00E0540D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F1082F082E6819AF00E0540D;
+			remoteInfo = castHouseWidget01Extension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F1082F242E6819B000E0540D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F1082F1F2E6819B000E0540D /* castHouseWidget01Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		F1082ECA2E680E2F00E0540D /* castHouse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = castHouse.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F1082ED72E680E3000E0540D /* castHouseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = castHouseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F1082EE12E680E3000E0540D /* castHouseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = castHouseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1082F092E6819AF00E0540D /* castHouseWidget01Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = castHouseWidget01Extension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1082F0B2E6819AF00E0540D /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		F1082F0D2E6819AF00E0540D /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F1082F202E6819B000E0540D /* Exceptions for "castHouseWidget01" folder in "castHouseWidget01Extension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F1082F082E6819AF00E0540D /* castHouseWidget01Extension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F1082ECC2E680E2F00E0540D /* castHouse */ = {
@@ -43,6 +83,14 @@
 		F1082EE42E680E3000E0540D /* castHouseUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = castHouseUITests;
+			sourceTree = "<group>";
+		};
+		F1082F0F2E6819AF00E0540D /* castHouseWidget01 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F1082F202E6819B000E0540D /* Exceptions for "castHouseWidget01" folder in "castHouseWidget01Extension" target */,
+			);
+			path = castHouseWidget01;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +117,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F1082F062E6819AF00E0540D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1082F0E2E6819AF00E0540D /* SwiftUI.framework in Frameworks */,
+				F1082F0C2E6819AF00E0540D /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +135,8 @@
 				F1082ECC2E680E2F00E0540D /* castHouse */,
 				F1082EDA2E680E3000E0540D /* castHouseTests */,
 				F1082EE42E680E3000E0540D /* castHouseUITests */,
+				F1082F0F2E6819AF00E0540D /* castHouseWidget01 */,
+				F1082F0A2E6819AF00E0540D /* Frameworks */,
 				F1082ECB2E680E2F00E0540D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +147,18 @@
 				F1082ECA2E680E2F00E0540D /* castHouse.app */,
 				F1082ED72E680E3000E0540D /* castHouseTests.xctest */,
 				F1082EE12E680E3000E0540D /* castHouseUITests.xctest */,
+				F1082F092E6819AF00E0540D /* castHouseWidget01Extension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F1082F0A2E6819AF00E0540D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F1082F0B2E6819AF00E0540D /* WidgetKit.framework */,
+				F1082F0D2E6819AF00E0540D /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +171,12 @@
 				F1082EC62E680E2F00E0540D /* Sources */,
 				F1082EC72E680E2F00E0540D /* Frameworks */,
 				F1082EC82E680E2F00E0540D /* Resources */,
+				F1082F242E6819B000E0540D /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				F1082F1E2E6819B000E0540D /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				F1082ECC2E680E2F00E0540D /* castHouse */,
@@ -163,6 +234,28 @@
 			productReference = F1082EE12E680E3000E0540D /* castHouseUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		F1082F082E6819AF00E0540D /* castHouseWidget01Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1082F212E6819B000E0540D /* Build configuration list for PBXNativeTarget "castHouseWidget01Extension" */;
+			buildPhases = (
+				F1082F052E6819AF00E0540D /* Sources */,
+				F1082F062E6819AF00E0540D /* Frameworks */,
+				F1082F072E6819AF00E0540D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F1082F0F2E6819AF00E0540D /* castHouseWidget01 */,
+			);
+			name = castHouseWidget01Extension;
+			packageProductDependencies = (
+			);
+			productName = castHouseWidget01Extension;
+			productReference = F1082F092E6819AF00E0540D /* castHouseWidget01Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +277,9 @@
 						CreatedOnToolsVersion = 16.4;
 						TestTargetID = F1082EC92E680E2F00E0540D;
 					};
+					F1082F082E6819AF00E0540D = {
+						CreatedOnToolsVersion = 16.4;
+					};
 				};
 			};
 			buildConfigurationList = F1082EC52E680E2F00E0540D /* Build configuration list for PBXProject "castHouse" */;
@@ -203,6 +299,7 @@
 				F1082EC92E680E2F00E0540D /* castHouse */,
 				F1082ED62E680E3000E0540D /* castHouseTests */,
 				F1082EE02E680E3000E0540D /* castHouseUITests */,
+				F1082F082E6819AF00E0540D /* castHouseWidget01Extension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +320,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		F1082EDF2E680E3000E0540D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1082F072E6819AF00E0540D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +357,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F1082F052E6819AF00E0540D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +376,11 @@
 			isa = PBXTargetDependency;
 			target = F1082EC92E680E2F00E0540D /* castHouse */;
 			targetProxy = F1082EE22E680E3000E0540D /* PBXContainerItemProxy */;
+		};
+		F1082F1E2E6819B000E0540D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F1082F082E6819AF00E0540D /* castHouseWidget01Extension */;
+			targetProxy = F1082F1D2E6819B000E0540D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -397,6 +513,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将图标保存到相册";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -424,6 +541,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "用于将图标保存到相册";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -510,6 +628,60 @@
 			};
 			name = Release;
 		};
+		F1082F222E6819B000E0540D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = castHouseWidget01/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = castHouseWidget01;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.FakeHouse.castHouse.castHouseWidget01;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1082F232E6819B000E0540D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = castHouseWidget01/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = castHouseWidget01;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.FakeHouse.castHouse.castHouseWidget01;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -545,6 +717,15 @@
 			buildConfigurations = (
 				F1082EF22E680E3000E0540D /* Debug */,
 				F1082EF32E680E3000E0540D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F1082F212E6819B000E0540D /* Build configuration list for PBXNativeTarget "castHouseWidget01Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1082F222E6819B000E0540D /* Debug */,
+				F1082F232E6819B000E0540D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
