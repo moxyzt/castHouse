@@ -1,0 +1,41 @@
+# Xcode / Swift
+.build/
+DerivedData/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.ipa
+
+# Swift Package Manager
+Packages/
+Package.resolved
+
+# CocoaPods (若使用)
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# User-specific
+*.moved-aside
+*.swp
+
+# Logs
+*.log
+
+# Secrets
+GoogleService-Info.plist
+*.p12
+*.mobileprovision
+*.key
+*.pem
+
